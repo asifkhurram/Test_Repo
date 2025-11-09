@@ -2,7 +2,6 @@
 //the Input/Output Stream library
 #include <iostream>
 
-
 //Tells the compiler to use the std namespace by default.
 //Without this line, you’d have to write std::cout and std::endl
 // instead of just cout and endl.
