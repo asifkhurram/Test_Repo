@@ -3,7 +3,7 @@ using namespace std;
 
 int main() {
     // Declare and initialize the first integer variable
-    int Number_1 = 7;
+    int Number_1 = 9;
     
     // Declare and initialize the second integer variable
     int Number_2 = 10;
